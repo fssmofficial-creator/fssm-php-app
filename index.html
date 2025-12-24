@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Brand | Public Website</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation CDN -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- ================= HEADER ================= -->
+  <header class="fixed top-0 w-full bg-white shadow z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+
+      <!-- Logo -->
+      <div class="text-2xl font-bold text-blue-600">
+        MyLogo
+      </div>
+
+      <!-- Navbar -->
+      <nav class="space-x-6 hidden md:block">
+      <a href="login.html">Login</a>
+
+       <a href="register.html" class="hover:text-blue-600">Register</a>
+
+      <a href="store_locater.php" class="hover:text-blue-600">Store Locator</a>
+       
+       <a href="products.html" class="hover:text-blue-600">Products</a>
+
+        <a href="#" class="hover:text-blue-600">Contact Us</a>
+       <a href="store_login.html">Store Login</a>
+        <a href="store_register.html" class="hover:text-blue-600">Store Registration</a>
+        <a href="#" class="hover:text-blue-600">About Us</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Spacer for fixed header -->
+  <div class="h-20"></div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="relative h-screen flex items-center justify-center bg-cover bg-center"
+           style="background-image: url('images/hero.jpg');">
+    <div class="bg-black bg-opacity-60 p-10 rounded-lg text-center"
+         data-aos="fade-up">
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">
+        Welcome to Our Brand
+      </h1>
+      <p class="text-gray-200 text-lg">
+        Modern design • Powerful system • Future ready
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= CONTENT SECTION ================= -->
+  <section class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center">
+    
+    <div data-aos="fade-right">
+      <h2 class="text-3xl font-bold mb-4">Why Choose Us?</h2>
+      <p class="text-gray-600 mb-4">
+        We provide modern solutions with beautiful UI, smooth animations,
+        secure login systems, dashboards and much more.
+      </p>
+      <p class="text-gray-600">
+        Scroll animations, mouse effects and responsive layouts make
+        your website premium.
+      </p>
+    </div>
+
+    <div data-aos="fade-left">
+      <img src="images/section.jpg" alt="Visual" class="rounded-xl shadow-lg">
+    </div>
+
+  </section>
+
+  <!-- ================= PARALLAX SECTION ================= -->
+  <section class="h-96 bg-fixed bg-center bg-cover flex items-center justify-center"
+           style="background-image: url('images/hero.jpg');">
+    <h2 class="text-white text-4xl font-bold bg-black bg-opacity-50 px-8 py-4 rounded"
+        data-aos="zoom-in">
+      Smooth Scroll Experience
+    </h2>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-gray-900 text-gray-300 mt-20">
+    <div class="max-w-7xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-8">
+
+      <div>
+        <h3 class="text-xl font-bold text-white mb-4">My Brand</h3>
+        <p>Building modern digital experiences.</p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-white mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-white">Login</a></li>
+          <li><a href="#" class="hover:text-white">Register</a></li>
+          <li><a href="#" class="hover:text-white">About Us</a></li>
+       <li><a href="#" class="hover:text-white">Products</a></li>
+
+
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-white mb-4">Contact</h3>
+        <p>Email: info@mybrand.com</p>
+        <p>Phone: +91 99999 99999</p>
+      </div>
+
+    </div>
+
+    <div class="text-center py-4 bg-gray-800">
+      © 2025 My Brand. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
